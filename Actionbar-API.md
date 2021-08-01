@@ -39,7 +39,7 @@ final ActionBarSection rightSection = playerBoard.getSection(Section.RIGHT);
 Eine ActionLine kann in eine ActionBarSection eingetragen werden.
 Jede Section kann sehr viele ActionLines haben. Jedoch wird immer nur diejenige mit der
 höchsten Priorität angezeigt.
-> https://i.imgur.com/OyltVT5.gif
+> ![](https://i.imgur.com/OyltVT5.gif)
 ```java
   @EventHandler
   public void onJoin(final PlayerJoinEvent event) {
