@@ -13,7 +13,7 @@ Zuerst müsst ihr das JitPack repo zu euren Maven dependency repositories hinzuf
     </repositories>
 ```
 
-Danach müsst ihr eine dependency für dieses github repo adden:
+Danach müsst ihr die dependency für dieses github repo adden:
 ```xml
     <dependency>
         <groupId>com.github.BlockLifeDE-Development</groupId>
