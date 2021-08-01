@@ -64,7 +64,7 @@ mit einer Priorität von `HIGH_PRIORITY - 1`
 
 
 Hier nochmal ein ausführliches Beispiel:
-> ![](https://i.imgur.com/ic2MDP7.mp4)
+> [![IMAGE ALT TEXT HERE](https://i.imgur.com/PWL17Gu.png)](https://i.imgur.com/ic2MDP7.mp4)
 ```java
   @EventHandler
   public void onJoin(final PlayerJoinEvent event) {
