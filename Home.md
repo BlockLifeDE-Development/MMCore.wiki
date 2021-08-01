@@ -1,5 +1,28 @@
 # Hier werden alle Module von MMCore erklärt
 
+## Im Projekt verwenden
+
+Zuerst müsst ihr das JitPack repo zu euren Maven dependency repositories hinzufügen:
+```xml
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+```
+
+Danach müsst ihr eine dependency für dieses github repo anlegen:
+```xml
+	<dependency>
+	    <groupId>com.github.BlockLifeDE-Development</groupId>
+	    <artifactId>MMCore</artifactId>
+	    <version>1.0.0</version>
+	</dependency>
+```
+
+Die Version sollte das neuste Release sein: [[Zu den releases]](https://github.com/BlockLifeDE-Development/MMCore/releases)
+
 ## APIs
 
 ### Actionbar API [[[Link]|Actionbar API]]
