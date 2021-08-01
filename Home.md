@@ -22,7 +22,7 @@ Danach müsst ihr die dependency für dieses github repo adden:
     </dependency>
 ```
 
-Die Version sollte das neuste Release sein: [[Zu den releases]](https://github.com/BlockLifeDE-Development/MMCore/releases)
+Die Version sollte der neuste Release sein: [[Zu den releases]](https://github.com/BlockLifeDE-Development/MMCore/releases)
 
 ## APIs
 
