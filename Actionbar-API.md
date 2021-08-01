@@ -98,3 +98,5 @@ Hier nochmal ein ausführliches Beispiel:
 ```
 
 Die Anzeige hat aus Performance Gründen eine zeitliche Auflösung von 10 Ticks (0.5 Sekunden).
+Es gibt für bestimmte Anlässe auch die Möglichkeit eine höhere Präzision für einzelne ActionLines
+zu bestimmen. Dies ist aber selten notwendig.
