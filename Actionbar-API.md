@@ -97,4 +97,4 @@ Hier nochmal ein ausführliches Beispiel:
   }
 ```
 
-Die Anzeige hat aus Performance Gründen eine zeitliche Auflösung von 1 Sekunde.
+Die Anzeige hat aus Performance Gründen eine zeitliche Auflösung von 10 Ticks (0.5 Sekunden).
