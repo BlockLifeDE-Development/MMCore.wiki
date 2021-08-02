@@ -5,6 +5,11 @@
 ### Beispiel 1
 
 > ![](https://i.imgur.com/OooWeWJ.gif)
+Hier sieht man, wie eine Anvil GUI geöffnet wird, um Input von einem
+Spieler zu bekommen. Dabei kann man auf das klicken von jedem Slot reagieren
+und sogar verhindern, dass die GUI ohne Eingabe geschlossen wird.
+
+
 
 ### Beispiel 2
 
