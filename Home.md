@@ -29,7 +29,7 @@ Die Version sollte der neuste Release sein: [[Zu den releases]](https://github.c
 ### Actionbar API [[[Link]|Actionbar API]]
 Wird verwendet, um die Actionbar anzupassen
 
-### Anvil GUI [WIP]
+### Anvil GUI [[[Link]|Anvil GUI]]
 Wird verwendet, um Input von einem Spieler durch eine Anvil GUI zu bekommen.
 
 ### GUI API [WIP]
