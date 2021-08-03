@@ -32,7 +32,7 @@ Wird verwendet, um die Actionbar anzupassen
 ### Anvil GUI [[[Link]|Anvil GUI]]
 Wird verwendet, um Input von einem Spieler durch eine Anvil GUI zu bekommen.
 
-### GUI API [WIP]
+### GUI API [[[Link]|GUI API]]
 Eine API, um GUIs schnell und performant zu beschreiben.
 
 ### Hologram API [WIP]
