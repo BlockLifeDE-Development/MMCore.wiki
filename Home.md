@@ -21,9 +21,8 @@ Danach müsst ihr die dependency für dieses github repo adden:
 	<version>1.0.0</version>
     </dependency>
 ```
-![](https://i.imgur.com/ufEtyGU.png)
-
-Die Version sollte der neuste Release sein: [[Zu den releases]](https://github.com/BlockLifeDE-Development/MMCore/releases)
+> Die Version sollte der neuste Release sein: [[Zu den releases]](https://github.com/BlockLifeDE-Development/MMCore/releases)
+> ![](https://i.imgur.com/ufEtyGU.png)
 
 ## APIs
 
