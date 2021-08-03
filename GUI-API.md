@@ -8,7 +8,7 @@
 ## Beispiel
 
 > [Klicke für Video]
-> [![](https://i.imgur.com/PWL17Gu.png)](https://i.imgur.com/4j2Au2k.mp4)
+> [![](https://i.imgur.com/EjI3ZlP.png)](https://i.imgur.com/4j2Au2k.mp4)
 
 GUI Implementierung:
 ```java
