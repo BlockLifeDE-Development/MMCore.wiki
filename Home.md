@@ -41,7 +41,7 @@ Wird für Hologramme verwendet.
 ### Scoreboard API [WIP]
 Wird verwendet, um Scoreboards zu gestalten.
 
-### Skin Client [WIP]
+### Skin Client [[[Link]|Skin Client]]
 Wird verwendet, um dem Spieler beliebige Skins zu geben, ohne einen
 anderen Spieler dafür zu benötigen.
 
