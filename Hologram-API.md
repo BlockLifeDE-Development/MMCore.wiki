@@ -41,7 +41,7 @@ Dies passiert über eine ``Function<Player, String>``.
 Die folgende Implementierung hat einige Schwächen und sollte nicht
 als Musterbeispiel verwendet werden.
 
-> ![](https://media0.giphy.com/media/5QRviHkZQkj7vFQdQn/giphy.gif?cid=790b76113acd7382770790ba5c5ad22ec3687fe27ae61672&rid=giphy.gif&ct=g)
+> ![](https://media3.giphy.com/media/OD8PXuGEL2nEhzXvyf/giphy.gif?cid=790b76117bbba4a540524ae5a88d82005f2320701476a87a&rid=giphy.gif&ct=g)
 
 ```java
   private void createDynamicHologram(final Location location) {
@@ -50,8 +50,8 @@ als Musterbeispiel verwendet werden.
     hologram.appendDynamicTextLine(player -> {
       final Location playerLoc = player.getLocation().subtract(0, 0.5, 0);
       final double x = (int) (playerLoc.getX() * 10) / 10D;
-      final double y = (int) (playerLoc.getX() * 10) / 10D;
-      final double z = (int) (playerLoc.getX() * 10) / 10D;
+      final double y = (int) (playerLoc.getY() * 10) / 10D;
+      final double z = (int) (playerLoc.getZ() * 10) / 10D;
       return "§6x: §e" + x + "§f | §6y: §e" + y + "§f | §6z: §e" + z;
     });
     TaskManager.getInstance().runTaskTimer(() -> hologram.getHologramLine(0).update(null), 1, 1);
