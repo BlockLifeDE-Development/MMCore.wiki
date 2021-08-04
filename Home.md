@@ -45,7 +45,7 @@ Wird verwendet, um Scoreboards zu gestalten.
 Wird verwendet, um dem Spieler beliebige Skins zu geben, ohne einen
 anderen Spieler dafür zu benötigen.
 
-### TabList API [WIP]
+### TabList API [[[Link]|TabList API]]
 Wird verwendet, damit jeder Spieler eine custom Tablist bekommt.
 
 ## Utility
