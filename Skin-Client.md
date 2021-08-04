@@ -26,8 +26,7 @@ Wir werden die Skins später natürlich nicht per Hand sonder per API hochladen.
 ```
 
 Diese API wird aber sehr wahrscheinlich nicht direkt von uns benutzt sondern über eine Abstraktionsebene
-mit Skin enums.
-So dass der code dann nur noch so aussieht:
+mit Skin enums, so dass unser code dann wie folgt aussieht:
 ```java
     PlayerSkin playerSkin = PlayerSkin.GANGSTER_1;
     playerSkin.applyTo(player);
