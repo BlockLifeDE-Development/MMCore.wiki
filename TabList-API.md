@@ -37,7 +37,7 @@ public class CoolTabList extends AbstractTabList {
 Hier bekommt jeder Spieler seine eigene TabList. Normalerweise sollte diese nicht
 mit einem Task geupdated werden sonder nur bei bestimmten Events.
 
-> ![](https://media2.giphy.com/media/2QhQssM54srAsGUMYf/giphy.gif?cid=790b7611fa936face8ad62aa446d5ab6dbc1b5dcb1baeb4b&rid=giphy.gif&ct=g)
+> ![](https://media0.giphy.com/media/PhxKyOkqXTUYYCMpjl/giphy.gif?cid=790b76111fb9b7cad4d0f1ed7bbe047dab2579c1a71e1cdc&rid=giphy.gif&ct=g)
 
 ```java
 public class DynamicTabList extends AbstractTabList {
