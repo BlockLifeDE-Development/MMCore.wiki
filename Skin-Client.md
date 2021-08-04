@@ -31,3 +31,4 @@ mit Skin enums, so dass unser code dann wie folgt aussieht:
     PlayerSkin playerSkin = PlayerSkin.GANGSTER_1;
     playerSkin.applyTo(player);
 ```
+> ![](https://i.imgur.com/zUY6j4d.png)
