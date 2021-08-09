@@ -2,9 +2,9 @@
 
 ## Im Projekt verwenden
 
-Folger dem Setup für Entwickler: [[[Link]|Entwickler Setup Guide]]
+### 1) Folge dem Setup für Entwickler: [[[Link]|Entwickler Setup Guide]]
 
-Zuerst müsst ihr das JitPack repo zu euren Maven dependency repositories hinzufügen:
+### 2) JitPack repo zu euren Maven dependency repositories hinzufügen:
 ```xml
     <repositories>
         ... Andere repos
