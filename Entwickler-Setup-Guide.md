@@ -32,7 +32,7 @@ Du solltest jetzt folgende Ansicht haben:
 
 ### Redis starten
 
-Redis ist einen In-Mempory Datenbank, welche quasi als Map<Key, Value> verwendet wird. Wir benutzen sie als cache.
+Redis ist eine In-Mempory Datenbank, welche quasi als Map<Key, Value> verwendet wird. Wir benutzen sie als cache.
 
 1) Öffne Powershell
 2) Gib `docker run --name RedisDB -p 6379:6379 -d redis` ein und warte bis redis in Docker gestartet wurde.
