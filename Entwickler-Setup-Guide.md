@@ -50,7 +50,7 @@ Du solltest jetzt beide Docker gestartet haben:
 Auf der rechten Seite kannst du die Container stoppen, neu starten oder in ihre Konsole schauen.
 
 ### MongoDB Compass installieren
-1) Gehe auf [https://www.mongodb.com/try/download/compass](https://www.mongodb.com/try/download/compass) und lade dier auf der rechten Seite die .exe Version herunter
+1) Gehe auf [https://www.mongodb.com/try/download/compass](https://www.mongodb.com/try/download/compass) und lade dir auf der rechten Seite die .exe Version herunter
 ![](https://i.imgur.com/pB90p7K.png)
 2) Installiere die app
 3) Starte eine Connection mit (Keine Änderungen):
